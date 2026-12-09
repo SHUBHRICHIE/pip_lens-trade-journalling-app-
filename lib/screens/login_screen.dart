@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-
+import 'regi.dart';
 class LoginScreen extends StatelessWidget {
   const LoginScreen({super.key});
 
@@ -98,7 +98,14 @@ class LoginScreen extends StatelessWidget {
                 const SizedBox(height: 15),
 
                 TextButton(
-                  onPressed: () {},
+                  onPressed: () {
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (context) => const RegiScreen(),
+                      ),
+                    );
+                  },
                   child: const Text(
                     "Don't have an account? Register",
                   ),
